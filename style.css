@@ -1,0 +1,63 @@
+body { 
+    font-family: Arial; 
+    text-align: center; 
+    margin-top: 50px; 
+}
+
+#startBtn { 
+    padding: 10px 20px; 
+    margin: 5px; 
+    font-size: 16px; 
+    cursor: pointer; 
+    background-color: #387243; 
+    color: white; 
+    border: none; 
+    border-radius: 30px; 
+}
+
+#prevBtn, #nextBtn {
+    padding: 10px 20px; 
+    margin: 5px; 
+    font-size: 16px; 
+    cursor: pointer; 
+    background-color: #a6c7cb; 
+    color: white; 
+    border: none; 
+    border-radius: 30px;
+}
+
+#timer { 
+    font-size: 24px; 
+    color: red; 
+    margin-bottom: 20px; 
+}
+
+#question { 
+    font-size: 22px; 
+    margin: 20px; 
+}
+
+.answers button { 
+    display: block; 
+    margin: 10px auto; 
+    padding: 10px 20px; 
+    font-size: 16px; 
+    cursor: pointer; 
+    background-color: #dbe7e8; 
+    color: rgb(68, 68, 68); 
+    border: none; 
+    border-radius: 30px;
+}
+
+.nav-buttons {
+    margin-top: 20px;
+}
+
+.star { 
+    font-size: 40px; 
+    color: gray; 
+}
+
+.star.filled { 
+    color: gold; 
+}

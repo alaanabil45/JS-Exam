@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>JS Exam</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="startPage">
+    <h1>Welcome to JS Exam</h1>
+    <p>Duration: 5 minutes</p>
+    <button id="startBtn">Start Exam</button>
+</div>
+
+<div id="questionPage" style="display:none;">
+    <div id="timer">05:00</div>
+    <div id="question"></div>
+    <div class="answers"></div>
+    <div class="nav-buttons">
+        <button id="prevBtn">Previous</button>
+        <button id="nextBtn">Next</button>
+    </div>
+</div>
+
+<div id="resultPage" style="display:none;">
+    <h1>Exam Finished!</h1>
+    <div id="score"></div>
+    <div id="stars"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
